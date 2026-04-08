@@ -5,3 +5,6 @@
 [Eric's Page](https://github.com/StanfordCS194/spr26-Team-5/wiki/Eric's-Page)
 
 [Emily's Page](https://github.com/StanfordCS194/spr26-Team-5/wiki/Emily's-Page)
+
+
+[James Page](https://github.com/StanfordCS194/spr26-Team-5/wiki/James's-Page)
