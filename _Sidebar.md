@@ -6,5 +6,6 @@
 
 [Emily's Page](https://github.com/StanfordCS194/spr26-Team-5/wiki/Emily's-Page)
 
+[Jessie's Page](https://github.com/StanfordCS194/spr26-Team-5/wiki/Jessie's-page)
 
 [James Page](https://github.com/StanfordCS194/spr26-Team-5/wiki/James's-Page)
