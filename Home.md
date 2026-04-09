@@ -19,8 +19,7 @@ Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
 | Person | | | | 
 | Person | | | | 
 | Person | | | | 
-![Mao](https://media.discordapp.net/attachments/998294555617153101/1491883073212514504/image.png?ex=69d94fe2&is=69d7fe62&hm=5afeff048a76e36d889fdfe9d88c72aca62cfe2c9246b7f39f035f7d172cf3c4&=&format=webp&quality=lossless&width=150&height=150)| Mao Yu Cheng| | | | 
+![Mao](https://media.discordapp.net/attachments/998294555617153101/1491883073212514504/image.png?ex=69d94fe2&is=69d7fe62&hm=5afeff048a76e36d889fdfe9d88c72aca62cfe2c9246b7f39f035f7d172cf3c4&=&format=webp&quality=lossless&width=180&height=180)| Mao Yu Cheng | Systems, SWE, AI | Always napping | Working on a impactful project | Always sleep-deprived
 
 # Team Communication
-
-[Wiki Home Page](../../wiki)
+[chengmao@stanford.edu](chengmao@stanford.edu)
