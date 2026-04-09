@@ -14,9 +14,10 @@ Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | --- | ---
 | Jose | | | |
 | Amelia | | | |
-| Evan |  | | | | Andrea | | | | 
-| Mike |  |  | | 
-| Lindsey |  |  | | 
+| Evan | | | | | 
+| Andrea | | | | 
+| Mike | | | | 
+| Lindsey | | | | 
 
 # Team Communication
 
