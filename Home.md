@@ -1,7 +1,7 @@
 # Team 5.375
 
 # Team Logo
-![team_logo](https://images-ext-1.discordapp.net/external/g0BsuatTARo8LijLgm0roYTMpa2g9Oie_Febjxvb-uo/https/chatgpt.com/backend-api/estuary/public_content/enc/eyJpZCI6Im1fNjlkNmI5MzIyZTMwODE5MTlhMGM0OGFjYmNjNzNmNTQ6c2VkaW1lbnQ6Ly9lMzVhMzQ2ZjZkMDQ0NzkjZmlsZV8wMDAwMDAwMDhiMzQ3MWY3ODMzZjI4ODNlYzY5NjhmNCNtZCIsInRzIjoiMjA1NTIiLCJwIjoicHlpIiwiY2lkIjoiMSIsInNpZyI6IjRjYjc3MDllNDQ2Njc5NjFmMzgyNmQyYjE5ZTY5NzRlYTU3M2UyNGUwNjFhZjg4NzUxMzgzZTAwODZmMjVkNDgiLCJ2IjoiMCIsImdpem1vX2lkIjpudWxsLCJjcyI6bnVsbCwiY2RuIjpudWxsLCJjcCI6bnVsbCwibWEiOm51bGx9?format=webp&width=300&height=300)
+![team_logo](https://images-ext-1.discordapp.net/external/g0BsuatTARo8LijLgm0roYTMpa2g9Oie_Febjxvb-uo/https/chatgpt.com/backend-api/estuary/public_content/enc/eyJpZCI6Im1fNjlkNmI5MzIyZTMwODE5MTlhMGM0OGFjYmNjNzNmNTQ6c2VkaW1lbnQ6Ly9lMzVhMzQ2ZjZkMDQ0NzkjZmlsZV8wMDAwMDAwMDhiMzQ3MWY3ODMzZjI4ODNlYzY5NjhmNCNtZCIsInRzIjoiMjA1NTIiLCJwIjoicHlpIiwiY2lkIjoiMSIsInNpZyI6IjRjYjc3MDllNDQ2Njc5NjFmMzgyNmQyYjE5ZTY5NzRlYTU3M2UyNGUwNjFhZjg4NzUxMzgzZTAwODZmMjVkNDgiLCJ2IjoiMCIsImdpem1vX2lkIjpudWxsLCJjcyI6bnVsbCwiY2RuIjpudWxsLCJjcCI6bnVsbCwibWEiOm51bGx9?format=webp&width=500&height=500)
 
 
 
@@ -19,7 +19,7 @@ Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
 | Person | | | | 
 | Person | | | | 
 | Person | | | | 
-![alt](url)| Mao Yu Cheng| | | | 
+![Mao](https://media.discordapp.net/attachments/998294555617153101/1491883073212514504/image.png?ex=69d94fe2&is=69d7fe62&hm=5afeff048a76e36d889fdfe9d88c72aca62cfe2c9246b7f39f035f7d172cf3c4&=&format=webp&quality=lossless&width=150&height=150)| Mao Yu Cheng| | | | 
 
 # Team Communication
 
