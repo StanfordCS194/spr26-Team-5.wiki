@@ -25,3 +25,4 @@ Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
 [jessiedong@stanford.edu](jessiedong@stanford.edu)
 [chengmao@stanford.edu](chengmao@stanford.edu)
 [erichchen@stanford.edu](erichchen@stanford.edu)
+[luograce@stanford.edu](luograce@stanford.edu)
