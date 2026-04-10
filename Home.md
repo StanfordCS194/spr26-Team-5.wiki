@@ -17,7 +17,7 @@ Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
 | Person | | | |
 | Person | | | |
 | Person | | | | 
-| ![Eric](https://cdn.discordapp.com/attachments/1391560392760623175/1491995037855252580/IMG_0451.JPG?ex=69d9b828&is=69d866a8&hm=a0ce8f4298f57a767fa206b6bd4cfd876fe4c4714bb2cc68d3814e71a40e20d7) | Eric Chen | AI/ML Research, Data Infrastructure (Spark, Kafka, Airflow), Full-Stack Python & C/C++ | I like piano | Brainstorming and completing a full SWE project | Compulsive need to finish 
+| ![Eric](https://cdn.discordapp.com/attachments/1391560392760623175/1491995037855252580/IMG_0451.JPG?ex=69d9b828&is=69d866a8&hm=a0ce8f4298f57a767fa206b6bd4cfd876fe4c4714bb2cc68d3814e71a40e20d7) | Eric Chen | AI/ML Research, Data Infrastructure (Spark, Kafka, Airflow), Full-Stack Python & C/C++ | I like piano | Brainstorming and completing a full SWE project | Compulsive need to complete projects
 ![Jessie](https://drive.google.com/uc?export=view&id=128R10rPIU_zKOp4yhto26hLMHkkdkyJw) | Jessie Dong | Data pipelines (Python, SQL), React/Next.js, API design, LLM/RAG systems | likes to crochet | improving system design at scale | Sometimes spreads attention across too many projects |
 ![Mao](https://media.discordapp.net/attachments/998294555617153101/1491883073212514504/image.png?ex=69d94fe2&is=69d7fe62&hm=5afeff048a76e36d889fdfe9d88c72aca62cfe2c9246b7f39f035f7d172cf3c4&=&format=webp&quality=lossless&width=180&height=180)| Mao Yu Cheng | Systems, Fullstack, AI/ML | Always napping | Working on a impactful project | Always sleep-deprived
 
