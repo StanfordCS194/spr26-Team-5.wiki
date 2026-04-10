@@ -23,4 +23,5 @@ Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
 
 # Team Communication
 [chengmao@stanford.edu](chengmao@stanford.edu)
+
 [jessiedong@stanford.edu](jessiedong@stanford.edu)
