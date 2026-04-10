@@ -6,7 +6,7 @@
 
 
 # Team Theme Music
-[Great Song](https://www.youtube.com/watch?v=ZoNH1HJr0OQ&list=RDZoNH1HJr0OQ&start_radio=1)
+[Great Song](https://youtu.be/ZoNH1HJr0OQ?si=9SXe8_B-Otj659ya)
 
 # Project Synopsis
 
