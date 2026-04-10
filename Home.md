@@ -20,7 +20,7 @@ Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
 | ![Emily](https://media.discordapp.net/attachments/767243920382885970/1492087029184462991/IMG_9715.jpg?ex=69da0dd5&is=69d8bc55&hm=d013a2c6f404e266e6472f346d8b319fef5bea719b3e98c598dc837f731808b6&=&format=webp&width=1792&height=1344) | Emily Xia | Full Stack, AI/ML | I enjoy Chinese poetry | Working in new areas and developing new skills | Suboptimal time management
 ![Jessie](https://drive.google.com/uc?export=view&id=128R10rPIU_zKOp4yhto26hLMHkkdkyJw) | Jessie Dong | Data pipelines (Python, SQL), React/Next.js, API design, LLM/RAG systems | likes to crochet | improving system design at scale | Sometimes spreads attention across too many projects |
 ![Mao](https://media.discordapp.net/attachments/998294555617153101/1491883073212514504/image.png?ex=69d94fe2&is=69d7fe62&hm=5afeff048a76e36d889fdfe9d88c72aca62cfe2c9246b7f39f035f7d172cf3c4&=&format=webp&quality=lossless&width=180&height=180)| Mao Yu Cheng | Fullstack, AI/ML | Always napping | Working on a impactful project | Always sleep-deprived
-
+| ![Grace](https://media.discordapp.net/attachments/993555666054697040/1492229527584116756/image0.jpg?ex=69da928b&is=69d9410b&hm=769726f75a2c33ffc9161be324df1fe2fbdf5b49e5221068fe3c40e7d454d53f&=&format=webp&width=1130&height=1296) | Grace Luo | AI/ML, Data Infrastructure | Loves golfing | Project design | Managing workload across the quarter |
 # Team Communication
 [jessiedong@stanford.edu](jessiedong@stanford.edu)
 [chengmao@stanford.edu](chengmao@stanford.edu)
