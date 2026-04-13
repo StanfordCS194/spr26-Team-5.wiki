@@ -9,7 +9,9 @@
 [Great Song](https://youtu.be/ZoNH1HJr0OQ?si=9SXe8_B-Otj659ya)
 
 # Project Synopsis
-We are aiming to create an Dementia Buddy, an application designed to provide real-time cognitive grounding for individuals with early-to-mid stage dementia through the use of ...
+Imagine a world where forgetting a loved one’s face doesn’t mean losing your connection to them. Dementia Buddy is a compassionate AI companion designed for the 55 million people worldwide living with dementia and the families who care for them. Using nothing more than a smartphone camera or a pair of Meta Ray-Ban smart glasses, Dementia Buddy instantly identifies the faces and objects around a user, speaking their names aloud and providing gentle context: “That’s Maria, your daughter. She visited you last Tuesday.”
+
+Dementia Buddy does not attempt to replace a person’s memory. Instead, it serves as a discreet, always-available bridge between the world a person sees and the world they remember. The product is built on three guiding principles: dignity (never making the user feel broken), simplicity (operable even as cognition declines), and safety (one-tap access to help when confusion becomes distress).
 
 # Team Wiki
 [Wiki](https://docs.google.com/document/d/10g8HimRICl_E4dlOiP-hBWrojFt2e6p3-8RS9nzMhBo/edit?usp=sharing)
