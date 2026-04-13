@@ -9,7 +9,10 @@
 [Great Song](https://youtu.be/ZoNH1HJr0OQ?si=9SXe8_B-Otj659ya)
 
 # Project Synopsis
+We are aiming to create a 
 
+# Team Wiki
+[Wiki](https://docs.google.com/document/d/10g8HimRICl_E4dlOiP-hBWrojFt2e6p3-8RS9nzMhBo/edit?usp=sharing)
 
 # Team Mamber Matrix
 Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
