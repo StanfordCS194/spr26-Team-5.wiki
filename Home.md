@@ -1,9 +1,5 @@
 # Team 5.375
-
-# Team Logo
 ![team_logo](https://images-ext-1.discordapp.net/external/g0BsuatTARo8LijLgm0roYTMpa2g9Oie_Febjxvb-uo/https/chatgpt.com/backend-api/estuary/public_content/enc/eyJpZCI6Im1fNjlkNmI5MzIyZTMwODE5MTlhMGM0OGFjYmNjNzNmNTQ6c2VkaW1lbnQ6Ly9lMzVhMzQ2ZjZkMDQ0NzkjZmlsZV8wMDAwMDAwMDhiMzQ3MWY3ODMzZjI4ODNlYzY5NjhmNCNtZCIsInRzIjoiMjA1NTIiLCJwIjoicHlpIiwiY2lkIjoiMSIsInNpZyI6IjRjYjc3MDllNDQ2Njc5NjFmMzgyNmQyYjE5ZTY5NzRlYTU3M2UyNGUwNjFhZjg4NzUxMzgzZTAwODZmMjVkNDgiLCJ2IjoiMCIsImdpem1vX2lkIjpudWxsLCJjcyI6bnVsbCwiY2RuIjpudWxsLCJjcCI6bnVsbCwibWEiOm51bGx9?format=webp&width=500&height=500)
-
-
 
 # Team Theme Music
 [Great Song](https://youtu.be/ZoNH1HJr0OQ?si=9SXe8_B-Otj659ya)
