@@ -13,8 +13,8 @@ Imagine a world where forgetting a loved one’s face doesn’t mean losing your
 
 Dementia Buddy does not attempt to replace a person’s memory. Instead, it serves as a discreet, always-available bridge between the world a person sees and the world they remember. The product is built on three guiding principles: dignity (never making the user feel broken), simplicity (operable even as cognition declines), and safety (one-tap access to help when confusion becomes distress).
 
-# Team Wiki
-[Wiki](https://docs.google.com/document/d/10g8HimRICl_E4dlOiP-hBWrojFt2e6p3-8RS9nzMhBo/edit?usp=sharing)
+# Team PRD
+[Product Requirement Doc](https://docs.google.com/document/d/10g8HimRICl_E4dlOiP-hBWrojFt2e6p3-8RS9nzMhBo/edit?usp=sharing)
 
 # Team Mamber Matrix
 Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
