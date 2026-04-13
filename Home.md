@@ -19,7 +19,6 @@ Dementia Buddy does not attempt to replace a person’s memory. Instead, it serv
 # Team Mamber Matrix
 Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | --- | ---
-| Person | | | |
 | ![Eric](https://cdn.discordapp.com/attachments/1391560392760623175/1491995037855252580/IMG_0451.JPG?ex=69d9b828&is=69d866a8&hm=a0ce8f4298f57a767fa206b6bd4cfd876fe4c4714bb2cc68d3814e71a40e20d7) | Eric Chen | AI/ML Research, Data Infrastructure (Spark, Kafka, Airflow), Full-Stack Python & C/C++ | I like piano | Brainstorming and completing a full SWE project | Compulsive need to complete projects
 | ![Emily](https://media.discordapp.net/attachments/767243920382885970/1492087029184462991/IMG_9715.jpg?ex=69da0dd5&is=69d8bc55&hm=d013a2c6f404e266e6472f346d8b319fef5bea719b3e98c598dc837f731808b6&=&format=webp&width=1792&height=1344) | Emily Xia | Full Stack, AI/ML | I enjoy Chinese poetry | Working in new areas and developing new skills | Suboptimal time management
 ![Jessie](https://drive.google.com/uc?export=view&id=128R10rPIU_zKOp4yhto26hLMHkkdkyJw) | Jessie Dong | Data pipelines (Python, SQL), React/Next.js, API design, LLM/RAG systems | likes to crochet | improving system design at scale | Sometimes spreads attention across too many projects |
