@@ -9,7 +9,7 @@
 [Great Song](https://youtu.be/ZoNH1HJr0OQ?si=9SXe8_B-Otj659ya)
 
 # Project Synopsis
-We are aiming to create a 
+We are aiming to create an Dementia Buddy, an application designed to provide real-time cognitive grounding for individuals with early-to-mid stage dementia through the use of ...
 
 # Team Wiki
 [Wiki](https://docs.google.com/document/d/10g8HimRICl_E4dlOiP-hBWrojFt2e6p3-8RS9nzMhBo/edit?usp=sharing)
