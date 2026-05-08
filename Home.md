@@ -15,7 +15,8 @@ Dementia Buddy does not attempt to replace a person’s memory. Instead, it serv
 # Customer Discovery
 [Summary](https://docs.google.com/document/d/1oYRBaGiFVOUj6SnALFYtHVJgkRUGf9HZplIIUG8Q-UU/edit?usp=sharing)
 
-#KPI & ODR
+# KPI & ODR
+[KPIs and ODRs](https://docs.google.com/document/d/1gDO-55eSWJnvztTnx8l2y_BfALclYp6wycqVWmKocQQ/edit?usp=sharing)
 
 
 # Team Mamber Matrix
