@@ -18,6 +18,8 @@ Dementia Buddy does not attempt to replace a person’s memory. Instead, it serv
 # KPI & ODR
 [KPIs and ODRs](https://docs.google.com/document/d/1gDO-55eSWJnvztTnx8l2y_BfALclYp6wycqVWmKocQQ/edit?usp=sharing)
 
+# Testing Plan for Demo 2
+[Testing Plan for Demo 2](https://docs.google.com/document/d/1pSRsnzHrhibHXzhLv2c9iy2pJJ3WS94j98M3GRoePoM/edit?tab=t.z5dwiahvrl6m)
 
 # Team Mamber Matrix
 Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
