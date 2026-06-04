@@ -21,6 +21,9 @@ Dementia Buddy does not attempt to replace a person’s memory. Instead, it serv
 # Testing Plan for Demo 2
 [Testing Plan for Demo 2](https://docs.google.com/document/d/1pSRsnzHrhibHXzhLv2c9iy2pJJ3WS94j98M3GRoePoM/edit?tab=t.z5dwiahvrl6m)
 
+# Promo Video
+[Promo Video](https://youtu.be/LAk1DnZv8D8)
+
 # Team Mamber Matrix
 Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | --- | ---
